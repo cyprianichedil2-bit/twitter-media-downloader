@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "X Media Downloader",
+  "version": "1.1.0",
+  "description": "Ajoute un bouton sur chaque post X/Twitter pour télécharger les images et GIF, avec choix de l'emplacement.",
+  "permissions": ["downloads"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["gif-encoder.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

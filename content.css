@@ -1,0 +1,12 @@
+.xmd-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 9999px; cursor: pointer;
+  color: rgb(113, 118, 123); transition: background-color .15s, color .15s;
+}
+.xmd-btn:hover { color: #1d9bf0; background-color: rgba(29, 155, 240, .1); }
+.xmd-btn svg { width: 18.75px; height: 18.75px; fill: currentColor; }
+.xmd-toast {
+  position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
+  background: #1d9bf0; color: #fff; padding: 10px 16px; border-radius: 8px;
+  font: 14px system-ui, sans-serif; z-index: 2147483647;
+}
