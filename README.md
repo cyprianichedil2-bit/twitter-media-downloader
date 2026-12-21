@@ -1,17 +1,5 @@
 # X Media Downloader
 
-```
-              .-"""""""""""-.
-          .-'     _______     '-.
-       .-'     .'#######'.       '-.
-     .'       /###/   \###\         '.
-    <        |###|  @  |###|          >
-     '.       \###\___/###/         .'
-       '-.     '.#######.'       .-'
-          '-.     '-----'     .-'
-              '-...........-'
-```
-
 Extension Chrome (Manifest V3) qui ajoute un bouton de téléchargement sur chaque post X/Twitter contenant des images ou des GIF.
 
 ## Fonctionnalités
